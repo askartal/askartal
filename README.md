@@ -1,4 +1,4 @@
-## Hi, I’m Ali Sinan 👋
+## Hi, I’m Ali 👋
 
 I’m a Computer Programming student curious about all kinds of software, from games and websites to desktop apps and automation tools. I build projects with AI.
 
